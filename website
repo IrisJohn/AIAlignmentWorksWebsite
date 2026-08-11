@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Safety Research - Iris John</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 3rem 0;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .header-links {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .header-links a {
+            color: #0066cc;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+        
+        .header-links a:hover {
+            text-decoration: underline;
+        }
+        
+        main {
+            padding: 2rem 0;
+        }
+        
+        section {
+            margin-bottom: 2.5rem;
+        }
+        
+        h2 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            font-weight: 500;
+            color: #222;
+        }
+        
+        .question-list {
+            list-style: none;
+        }
+        
+        .question-list li {
+            padding: 1rem;
+            margin-bottom: 0.75rem;
+            background-color: #ffffff;
+            border-left: 3px solid #0066cc;
+            border-radius: 3px;
+        }
+        
+        .question-list li p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+        
+        footer {
+            border-top: 1px solid #e0e0e0;
+            padding: 2rem 0;
+            color: #666;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Iris John</h1>
+            <p class="subtitle">AI Safety Research</p>
+            <div class="header-links">
+                <a href="https://irisjohn.github.io/ConsentGraph/">ConsentGraph Research</a>
+                <a href="https://www.linkedin.com/in/iris-john-rose/">LinkedIn</a>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <section>
+                <h2>Research Questions</h2>
+                <ul class="question-list">
+                    <li>
+                        <p><strong>Sequential Modular Training for Alignment:</strong> Does staged capability development with stage-specific AI constitutions improve both model performance and alignment compared to end-to-end pretraining?</p>
+                    </li>
+                    <li>
+                        <p><strong>Hallucination and Grounding:</strong> How can modular pretraining reduce hallucination through constitutional grounding, and what are the trade-offs with model capability?</p>
+                    </li>
+                    <li>
+                        <p><strong>Prompt Manipulation Resistance:</strong> Can progressive alignment training create robust defenses against prompt injection and adversarial attacks?</p>
+                    </li>
+                    <li>
+                        <p><strong>Web Surveillance and Dark Patterns:</strong> How do deceptive consent mechanisms on the web persist despite privacy regulations, and what graph-based analysis methods reveal hidden tracking ecosystems?</p>
+                    </li>
+                    <li>
+                        <p><strong>Open-Weight Model Security:</strong> What are the attack surfaces on open-source models (safety removal, data poisoning, distillation attacks), and how can we measure and mitigate these vulnerabilities?</p>
+                    </li>
+                    <li>
+                        <p><strong>Production AI Failure Modes:</strong> How do alignment constraints crystallize during training, and how do deployment constraints feed back into model development decisions?</p>
+                    </li>
+                </ul>
+            </section>
+            
+            <section>
+                <h2>Current Work</h2>
+                <p>I am exploring the intersection of model interpretability, alignment safety, and production robustness through both theoretical research and systems engineering. My work focuses on understanding how AI systems can be made more reliable, grounded, and auditable from the ground up.</p>
+            </section>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Iris John. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
